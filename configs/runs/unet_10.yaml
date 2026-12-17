@@ -1,0 +1,8 @@
+run_id: unet_10
+label: U-Net, 10%
+description: U-Net baseline trained on 10 % of the training split.
+model: unet
+data_volume: 10
+training:
+  num_epochs: 200
+  early_stopping_patience: 20

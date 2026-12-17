@@ -1,0 +1,12 @@
+run_id: unet_100_wloss5
+label: U-Net, Weighted Loss (Factor 5.0), 100%
+description: U-Net baseline trained on 100 % of the training split. The training loss of pixels with AGB in [5, 300] t is weighted by a factor of 5.
+model: unet
+data_volume: 100
+training:
+  num_epochs: 100
+  early_stopping_patience: 10
+loss:
+  variant: weighted
+  weight_range: [5, 300]
+  factor: 5.0

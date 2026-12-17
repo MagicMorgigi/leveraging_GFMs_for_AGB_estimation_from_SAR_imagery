@@ -1,0 +1,24 @@
+=== Run ===
+run_id                : lp_1
+label                 : LP, 1%
+model                 : lp
+data_volume           : 1%
+best_epoch            : 2000
+test_precision        : fp16 (autocast)
+test_flash_attention  : True
+n_test_tiles          : 2773
+n_test_pixels         : 181731328
+
+=== Train/Val at best epoch ===
+train_mse             : 3424.919391
+val_mse               : 3545.871202
+val_rmse              : 59.547218
+val_mae               : 40.514336
+val_r2                : 0.300110
+
+=== Test ===
+test_mse              : 3741.666110
+test_rmse             : 61.169160
+test_mae              : 41.022140
+test_r2               : 0.303770
+frac_negative_preds   : 0.074082

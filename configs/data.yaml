@@ -1,0 +1,52 @@
+# https://zenodo.org/records/24939263 (doi: 10.5281/zenodo.24939263)
+zenodo_record: 24939263
+
+archives:
+  s1_train_100.tar.gz:
+    set: train-100
+    content: s1
+    sha256: 7efe058eda22d2d584ad41062e6c446471b7105dd511d120b5e172ae9558964e
+  s1_train_10.tar.gz:
+    set: train-10
+    content: s1
+    sha256: 547aa172e2717b518dcc20ba6e16cab4fb0bbdb8286f1440f79e3da26a356678
+  s1_train_5.tar.gz:
+    set: train-5
+    content: s1
+    sha256: c8052ea76d75b2a80803da273db7ced2788a5360399c0c08066d941e4eae5751
+  s1_train_1.tar.gz:
+    set: train-1
+    content: s1
+    sha256: b1633a976a5dd8f29d6faa61494e15d50136bcff123f2990afbe9425776baf67
+  s1_val.tar.gz:
+    set: val
+    content: s1
+    sha256: 4dc30e512fe48eff40a002550c48153b310a8594e3a4b91cda20b807ddb5b6d2
+  s1_test.tar.gz:
+    set: test
+    content: s1
+    sha256: 5fd21cd8bacfa1fa37befd9aa8c122d782be383b05d2bfd3ceb7cf87119d258d
+  labels_train_100.tar.gz:
+    set: train-100
+    content: agb
+    sha256: 82185dd02a927d07e90f217a33b666dc0186fa3ce0df0c7cd7aa84510687b396
+  labels_train_10.tar.gz:
+    set: train-10
+    content: agb
+    sha256: a10132f1e720a3061bc2e645acdfad2b38973ab731612df85d4c113cab19578a
+  labels_train_5.tar.gz:
+    set: train-5
+    content: agb
+    sha256: b4641205cc3d485a3916363ca523e448fde25d8b62ad7e8130fb6431dc9189b0
+  labels_train_1.tar.gz:
+    set: train-1
+    content: agb
+    sha256: 1e4b715cf00c5d91e9d2ef33b153535b07552129b8fd00247f2289ba3f2aa7db
+  labels_val.tar.gz:
+    set: val
+    content: agb
+    sha256: 6861d4cb4551646ce1579ea7931fc6a7d7a183eec7f901433fde91de29aa5b15
+  labels_test.tar.gz:
+    set: test
+    content: agb
+    sha256: d947aff7e846366f3cbe9a61339a4da918989bad4289fea13373eff369222639

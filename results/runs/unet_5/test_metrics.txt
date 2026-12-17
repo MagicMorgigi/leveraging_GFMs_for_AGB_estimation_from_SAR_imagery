@@ -1,0 +1,23 @@
+=== Run ===
+run_id                : unet_5
+label                 : U-Net, 5%
+model                 : unet
+data_volume           : 5%
+best_epoch            : 245
+test_precision        : fp16 (autocast)
+n_test_tiles          : 2773
+n_test_pixels         : 181731328
+
+=== Train/Val at best epoch ===
+train_mse             : 348.269597
+val_mse               : 2554.045641
+val_rmse              : 50.537567
+val_mae               : 30.925590
+val_r2                : 0.495878
+
+=== Test ===
+test_mse              : 2688.143788
+test_rmse             : 51.847312
+test_mae              : 31.176771
+test_r2               : 0.499804
+frac_negative_preds   : 0.000000

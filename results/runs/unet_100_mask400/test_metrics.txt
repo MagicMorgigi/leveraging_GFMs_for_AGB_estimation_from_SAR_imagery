@@ -1,0 +1,23 @@
+=== Run ===
+run_id                : unet_100_mask400
+label                 : U-Net, Masking AGB targets > 400, 100%
+model                 : unet
+data_volume           : 100%
+best_epoch            : 23
+test_precision        : fp16 (autocast)
+n_test_tiles          : 2773
+n_test_pixels         : 181731328
+
+=== Train/Val at best epoch ===
+train_mse             : 1406.568199
+val_mse               : 1895.891741
+val_rmse              : 43.541839
+val_mae               : 26.132599
+val_r2                : 0.625786
+
+=== Test ===
+test_mse              : 2000.712355
+test_rmse             : 44.729323
+test_mae              : 26.312571
+test_r2               : 0.627718
+frac_negative_preds   : 0.000000

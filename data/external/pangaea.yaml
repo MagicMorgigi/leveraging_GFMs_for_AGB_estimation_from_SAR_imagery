@@ -1,0 +1,15 @@
+# Uni-temporal Sentinel-1 configurations on BioMassters (frozen encoder, UPerNet decoder),
+# as listed in Tab. 4.12 of the thesis.
+source: >-
+  V. Marsocci et al., "PANGAEA: Assessing Geospatial Foundation Models Capabilities through
+  a Global and Inclusive Benchmark", IEEE Geoscience and Remote Sensing Magazine, vol. 14,
+  no. 1, pp. 245-285, 2026, doi:10.1109/MGRS.2025.3628194.
+configurations:
+  - name: CROMA + UPerNet
+    trainable_parameters_million: 46.95
+    rmse_t_100pct: 49.19
+    rmse_t_10pct: 51.43
+  - name: S12-MAE + UPerNet
+    trainable_parameters_million: 30.89
+    rmse_t_100pct: 51.69
+    rmse_t_10pct: 54.41

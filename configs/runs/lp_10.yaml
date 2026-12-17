@@ -1,0 +1,8 @@
+run_id: lp_10
+label: LP, 10%
+description: Frozen AnySat encoder with a trainable linear probe (1x1 convolution), trained on 10 % of the training split.
+model: lp
+data_volume: 10
+training:
+  num_epochs: 200
+  early_stopping_patience: 20

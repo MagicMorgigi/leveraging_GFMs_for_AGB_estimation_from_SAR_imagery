@@ -1,0 +1,11 @@
+run_id: unet_100_mask400
+label: U-Net, Masking AGB targets > 400, 100%
+description: U-Net baseline trained on 100 % of the training split. Pixels with AGB above 400 t are excluded from the training loss.
+model: unet
+data_volume: 100
+training:
+  num_epochs: 100
+  early_stopping_patience: 10
+loss:
+  variant: masked
+  threshold: 400

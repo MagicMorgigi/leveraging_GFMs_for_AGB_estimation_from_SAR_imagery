@@ -221,3 +221,12 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# Project
+outputs/
+*.tar.gz
+*.pt
+.extraction_done
+data/biomassters/
+data/anysat/
+data/checkpoints/

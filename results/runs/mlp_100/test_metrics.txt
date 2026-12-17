@@ -1,0 +1,24 @@
+=== Run ===
+run_id                : mlp_100
+label                 : MLP, 100%
+model                 : mlp
+data_volume           : 100%
+best_epoch            : 62
+test_precision        : fp16 (autocast)
+test_flash_attention  : True
+n_test_tiles          : 2773
+n_test_pixels         : 181731328
+
+=== Train/Val at best epoch ===
+train_mse             : 2765.635007
+val_mse               : 2657.046413
+val_rmse              : 51.546546
+val_mae               : 32.113663
+val_r2                : 0.475548
+
+=== Test ===
+test_mse              : 2820.185027
+test_rmse             : 53.105414
+test_mae              : 32.525297
+test_r2               : 0.475234
+frac_negative_preds   : 0.000000

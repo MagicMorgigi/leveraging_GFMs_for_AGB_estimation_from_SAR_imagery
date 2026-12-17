@@ -1,0 +1,5 @@
+# Direct dependencies (torch and flash-attn: see README.md)
+matplotlib==3.10.0
+numpy==2.4.6
+PyYAML==6.0.4
+tifffile==2026.11.26

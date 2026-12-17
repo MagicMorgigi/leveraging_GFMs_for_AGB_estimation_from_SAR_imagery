@@ -1,0 +1,8 @@
+run_id: mlp_100
+label: MLP, 100%
+description: Frozen AnySat encoder with a trainable MLP head, trained on 100 % of the training split.
+model: mlp
+data_volume: 100
+training:
+  num_epochs: 100
+  early_stopping_patience: 10

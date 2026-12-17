@@ -1,0 +1,23 @@
+=== Run ===
+run_id                : unet_100_wloss5
+label                 : U-Net, Weighted Loss (Factor 5.0), 100%
+model                 : unet
+data_volume           : 100%
+best_epoch            : 16
+test_precision        : fp16 (autocast)
+n_test_tiles          : 2773
+n_test_pixels         : 181731328
+
+=== Train/Val at best epoch ===
+train_mse             : 1863.703926
+val_mse               : 1932.237178
+val_rmse              : 43.957220
+val_mae               : 27.361241
+val_r2                : 0.618612
+
+=== Test ===
+test_mse              : 2041.298567
+test_rmse             : 45.180732
+test_mae              : 27.609062
+test_r2               : 0.620166
+frac_negative_preds   : 0.000000

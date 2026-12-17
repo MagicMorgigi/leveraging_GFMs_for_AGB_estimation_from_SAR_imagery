@@ -1,0 +1,29 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the master's thesis it was written for."
+type: software
+title: "Leveraging Geospatial Foundation Models for Biomass Estimation from SAR Imagery: code"
+authors:
+  - family-names: Morgalla
+    given-names: Felix
+    affiliation: TU Berlin
+license: MIT
+repository-code: "https://github.com/MagicMorgigi/leveraging_GFMs_for_AGB_estimation_from_SAR_imagery"
+keywords:
+  - aboveground biomass
+  - Sentinel-1
+  - SAR
+  - geospatial foundation models
+  - AnySat
+  - BioMassters
+preferred-citation:
+  type: thesis
+  thesis-type: "Master's thesis"
+  title: "Leveraging Geospatial Foundation Models for Biomass Estimation from SAR Imagery"
+  authors:
+    - family-names: Morgalla
+      given-names: Felix
+      affiliation: TU Berlin
+  institution:
+    name: TU Berlin
+  year: 2026
+  month: 11
