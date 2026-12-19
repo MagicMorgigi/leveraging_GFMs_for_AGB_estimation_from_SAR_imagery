@@ -20,7 +20,9 @@ and Linux). Which steps need which hardware is summarized under
 ### 1 Install Python 3.13
 
 - Windows: install the Python install manager (from python.org/downloads or the Microsoft Store),
-  then run `py install 3.13`.
+  then run `py install 3.13`. If the install manager asks questions on its first start, allow
+  paths longer than 260 characters, since PyTorch installs files with long paths. Adding its
+  commands directory to PATH and installing the latest Python version are not needed.
 - macOS: use the installer from python.org/downloads.
 - Linux: use the package manager of your distribution if it offers Python 3.13, otherwise see
   python.org/downloads.
@@ -34,11 +36,15 @@ git clone https://github.com/MagicMorgigi/leveraging_GFMs_for_AGB_estimation_fro
 cd leveraging_GFMs_for_AGB_estimation_from_SAR_imagery
 ```
 
+On Windows, Smart App Control can block Git for Windows when it connects to GitHub. Then use the
+ZIP file.
+
 Without Git, open the repository on GitHub and choose Code, then Download ZIP. A fixed version,
-for example the one cited by its DOI, is on the Releases page as Source code (zip). Unzip the file
-and open a terminal in the extracted folder. On Windows 11 you can right-click inside the folder
-in File Explorer and open it in Terminal. Otherwise change to the folder with `cd` followed by its
-path.
+for example the one cited by its DOI, is on the Releases page as Source code (zip). Unzip the
+file. Extract All in the Windows File Explorer puts the files into a folder of the same name
+inside the extracted folder. Open a terminal in the folder that contains `README.md`. On Windows
+11 you can right-click inside that folder in File Explorer and open it in Terminal. Otherwise
+change to the folder with `cd` followed by its path.
 
 Run all further commands in this folder.
 
@@ -100,9 +106,13 @@ for example `gfm-agb tables`. `gfm-agb --help` lists all commands, and `gfm-agb 
 explains the options of one command. `gfm-agb` is available while the virtual environment is
 active.
 
-If Windows blocks a program of the environment (Smart App Control, for example, can block
-`pip.exe` or `gfm-agb.exe`), run it through Python instead: `python -m pip ...` instead of
-`pip ...` and `python -m gfm_agb ...` instead of `gfm-agb ...`.
+If Windows blocks a program of the environment, run it through Python instead: `python -m pip ...`
+instead of `pip ...` and `python -m gfm_agb ...` instead of `gfm-agb ...`. Smart App Control, for
+example, can block `pip.exe` or `gfm-agb.exe`. The message then names a Device Guard or
+Application Control policy.
+
+If pip reports on Windows that Windows Long Path support is not enabled, run
+`py install --configure`, allow long paths and run the installation again.
 
 ### 5 Check the computer
 
@@ -125,9 +135,9 @@ gfm-agb data fetch train-100 val test --labels-only
 gfm-agb figure 3.3
 ```
 
-Tables and figures go to `outputs/`. `gfm-agb figure 3.3` also compares its statistics with the
-thesis. The data come from Zenodo. If a download stops, run the same command again. It continues
-where it stopped.
+Tables and figures go to `outputs/`. Every command that writes results takes another folder with
+`--output-dir`. `gfm-agb figure 3.3` also compares its statistics with the thesis. The data come
+from Zenodo. If a download stops, run the same command again. It continues where it stopped.
 
 ### 7 Evaluation and its figures
 
@@ -149,9 +159,11 @@ gfm-agb figure 4.3
 gfm-agb figure 4.4
 ```
 
-`gfm-agb evaluate` compares every test metric with the stored one and prints the difference. On a
-cluster, run the `fetch` commands where internet access is available (for example on the login
-node) and the other commands as jobs of the cluster (see its documentation).
+`gfm-agb evaluate` compares every test metric with the stored one and prints the difference. If
+it writes to another folder with `--output-dir`, pass the same folder to `gfm-agb figure 4.4` and
+`gfm-agb density` with `--evaluation-dir`. On a cluster, run the `fetch` commands where internet
+access is available (for example on the login node) and the other commands as jobs of the cluster
+(see its documentation).
 
 Without a GPU, download only the checkpoints you need and add `--allow-fallback`. The commands
 then compute in fp32 on the CPU and note this in their outputs. This is practical for the U-Net
@@ -323,8 +335,8 @@ mlp_1                MLP, 1%                                           2000     
 
 `results/` holds the results of the thesis: `runs/<run_id>/test_metrics.txt` and
 `training_history.csv` of each run, `regression_stats.csv` and the training curves.
-`gfm-agb tables` and `gfm-agb curves` read them by default. With `--results-dir outputs/training`
-they use retrained runs instead.
+`gfm-agb tables` and `gfm-agb curves` read them by default. With `--results-dir outputs/training`,
+or the folder given to `gfm-agb train --output-dir`, they use retrained runs instead.
 
 ### Evaluation
 
