@@ -2,6 +2,14 @@ cff-version: 1.2.0
 message: "If you use this code, please cite the master's thesis it was written for."
 type: software
 title: "Leveraging Geospatial Foundation Models for Biomass Estimation from SAR Imagery: code"
+version: 1.0.0
+date-released: 2026-11-27
+abstract: >-
+  Code to reproduce the experiments and results of the master's thesis of the same title
+  (Felix Morgalla, TU Berlin, 2026). The thesis estimates aboveground biomass (AGB) from Sentinel-1
+  SAR imagery of the BioMassters dataset. It compares a U-Net baseline with the geospatial
+  foundation model AnySat, whose frozen features are passed to a linear probe (LP) or an MLP head,
+  for 100 %, 10 %, 5 % and 1 % of the training data.
 authors:
   - family-names: Morgalla
     given-names: Felix
