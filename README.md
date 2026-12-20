@@ -6,6 +6,8 @@ SAR imagery of the BioMassters dataset. It compares a U-Net baseline with the ge
 foundation model AnySat, whose frozen features are passed to a linear probe (LP) or an MLP head,
 for 100 %, 10 %, 5 % and 1 % of the training data.
 
+- Code (all versions): https://doi.org/10.5281/zenodo.25454965
+- Code (version 1.0.0): https://doi.org/10.5281/zenodo.25454966
 - Data (curated BioMassters archives): https://doi.org/10.5281/zenodo.24939263
 - Checkpoints of all 18 runs: https://doi.org/10.5281/zenodo.25017342
 - Notebook that runs all steps: [notebooks/reproduce.ipynb](notebooks/reproduce.ipynb)

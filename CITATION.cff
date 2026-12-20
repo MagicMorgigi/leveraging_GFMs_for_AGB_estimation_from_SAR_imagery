@@ -16,6 +16,11 @@ authors:
     affiliation: TU Berlin
 license: MIT
 repository-code: "https://github.com/MagicMorgigi/leveraging_GFMs_for_AGB_estimation_from_SAR_imagery"
+doi: 10.5281/zenodo.25454965
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25454966
+    description: "Version 1.0.0"
 keywords:
   - aboveground biomass
   - Sentinel-1
